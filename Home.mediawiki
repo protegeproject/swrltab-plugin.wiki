@@ -2,7 +2,7 @@ The SWRLTab Plugin is a [https://github.com/protegeproject/swrlapi/wiki SWRLAPI]
 
 Its main components include:
 
-* A [https://github.com/protegeproject/swrlapi/wiki/SWRLEditor SWRLEditor] for editing SWRL rules and SQWRL queries.
+* A [https://github.com/protegeproject/swrlapi/wiki/SWRLEditor SWRL Editor] for editing SWRL rules and SQWRL queries.
 
 * A [SWRLRuleTab XXX] for executing SWRL rules.
 
