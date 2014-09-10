@@ -4,7 +4,7 @@ Its main components include:
 
 * A [SWRLEditor XXX] for editing SWRL rules and SQWRL queries.
 
-* A [SWRLTab XXX] for executing SWRL rules.
+* A [SWRLRuleTab XXX] for executing SWRL rules.
 
 * A [SQWRLQueryTab XXX] for executing SQWRL queries.
 
