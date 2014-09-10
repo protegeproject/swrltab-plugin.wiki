@@ -4,7 +4,7 @@ Its main components include:
 
 * A [https://github.com/protegeproject/swrlapi/wiki/SWRLEditor SWRL Editor] for editing SWRL rules and SQWRL queries.
 
-* A [SWRLRuleTab XXX] for executing SWRL rules.
+* A [https://github.com/protegeproject/swrlapi-drools-engine/wiki Drools Rule Engine] and associated [https://github.com/protegeproject/swrlapi-drools-engine/wiki/SWRLDroolsTab SWRL Drools Tab] for executing SWRL rules.
 
 * A [https://github.com/protegeproject/swrlapi/wiki/SQWRLQueryTab SQWRL Query Tab] for executing SQWRL queries.
 
