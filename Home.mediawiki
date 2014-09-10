@@ -8,5 +8,6 @@ Its main components include:
 
 * A [https://github.com/protegeproject/swrlapi/wiki/SQWRLQueryTab SQWRL Query Tab] for executing SQWRL queries.
 
-
 * An [https://github.com/protegeproject/swrlapi/wiki/OWL2RLTab OWL 2 RL Tab] for interacting with SWRLAPI-based [http://www.w3.org/TR/owl2-profiles/#OWL_2_RL OWL 2 RL] reasoners.
+
+Documentation on the underlying SWRLAPI can be found [https://github.com/protegeproject/swrlapi/wiki here].
