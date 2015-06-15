@@ -1,4 +1,4 @@
-The SWRLTab Plugin is a [https://github.com/protegeproject/swrlapi/wiki SWRLAPI]-based plugin that provides a set of graphical interfaces for managing SWRL rules in the [http://protege.stanford.edu Protégé Desktop Ontology Editor] (version 5.0 and higher).
+The SWRLTab Plugin is a [https://github.com/protegeproject/swrlapi/wiki SWRLAPI]-based plugin that provides a set of graphical interfaces for managing SWRL rules and SQWRL queries in the [http://protege.stanford.edu Protégé Desktop Ontology Editor] (version 5.0 and higher).
 
 Its main components include:
 
