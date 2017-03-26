@@ -10,4 +10,6 @@ Its main components include:
 
 * An [https://github.com/protegeproject/swrlapi/wiki/OWL2RLTab OWL 2 RL Tab] for interacting with SWRLAPI-based [http://www.w3.org/TR/owl2-profiles/#OWL_2_RL OWL 2 RL] reasoners.
 
-This plugin is distributed with Protégé. The most recent plugin release can be downloaded in Protégé via the <tt>File->Check for plugins...</tt> menu item.
+This plugin is distributed with Protégé. The editor and query tabs can be enabled in Protégé via the <tt>Window->Tabs</tt> menu item.
+
+The most recent plugin release can be downloaded in Protégé via the <tt>File->Check for plugins...</tt> menu item.
