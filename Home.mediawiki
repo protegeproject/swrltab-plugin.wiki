@@ -1,15 +1,23 @@
-The SWRLTab Plugin is a [https://github.com/protegeproject/swrlapi/wiki SWRLAPI]-based plugin that provides a set of graphical interfaces for managing SWRL rules and SQWRL queries in the [http://protege.stanford.edu Protégé Desktop Ontology Editor] (version 5.0 and higher).
+The SWRLTab Plugin provides SWRL rule and SQWRL query editors in Protégé Desktop. Enable them using <tt>Window → Tabs → SWRLTab</tt> and <tt>SQWRLTab</tt>.
 
-Its main components include:
+== Protégé 6 development branch ==
 
-* A [https://github.com/protegeproject/swrlapi/wiki/SWRLEditor SWRL Editor] for editing SWRL rules and SQWRL queries.
+The <tt>protege-6</tt> branch is SWRLAPI 2.1.5-SNAPSHOT with OWLAPI 5.5.1, validated on JDK 17 against unmodified Protégé 6.0.0-alpha-1 (<tt>protege6/release-6.0.0-alpha-1</tt>). This is a source development build, not a published update for Protégé 5.
 
-* A [https://github.com/protegeproject/swrlapi-drools-engine/wiki Drools-based SWRL Rule Engine] and associated [https://github.com/protegeproject/swrlapi-drools-engine/wiki/SWRLDroolsTab SWRL Drools Tab] for executing SWRL rules.
+* [https://github.com/protegeproject/swrltab-plugin/blob/protege-6/README.md Build and load the plugin].
+* [https://github.com/protegeproject/swrltab-plugin/blob/protege-6/docs/built-in-registration.md Register a third-party built-in library], including a tested contributor and lifecycle/OSGi contracts.
+* [https://github.com/protegeproject/swrlapi-project/blob/protege-6/docs/owlapi5-migration.md OWLAPI 5 migration guide].
+* [https://github.com/protegeproject/swrlapi-project/blob/protege-6/ops/runbook.md#last-validation Validation evidence and known compatibility limits].
 
-* A [https://github.com/protegeproject/swrlapi/wiki/SQWRLQueryTab SQWRL Query Tab] for executing SQWRL queries.
+== Released Protégé 5 builds ==
 
-* An [https://github.com/protegeproject/swrlapi/wiki/OWL2RLTab OWL 2 RL Tab] for interacting with SWRLAPI-based [http://www.w3.org/TR/owl2-profiles/#OWL_2_RL OWL 2 RL] reasoners.
+Released 2.1.4 targets Protégé 5.6.9 / OWLAPI 4.5.29. Use the release's compatibility information and the matching plugin update channel; do not install the Protégé 6 snapshot as a Protégé 5 update.
 
-This plugin is distributed with Protégé. The editor and query tabs can be enabled in Protégé via the <tt>Window->Tabs</tt> menu item.
+== Language and interface reference ==
 
-The most recent plugin release can be downloaded in Protégé via the <tt>File->Check for plugins...</tt> menu item.
+* [https://github.com/protegeproject/swrlapi/wiki/SWRLEditor SWRL Editor].
+* [https://github.com/protegeproject/swrlapi-drools-engine/wiki/SWRLDroolsTab SWRL Drools Tab].
+* [https://github.com/protegeproject/swrlapi/wiki/SQWRLQueryTab SQWRL Query Tab].
+* [https://github.com/protegeproject/swrlapi/wiki/OWL2RLTab OWL 2 RL Tab].
+
+[https://github.com/protegeproject/swrltab-plugin/blob/protege-6/license.txt BSD 2-Clause license].
